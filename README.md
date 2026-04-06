@@ -2,7 +2,7 @@
 
 I am a current senior studying Computer Science at the University of Vermont. Over the course of my academic journey, I have developed an interest in various disciplines, including full-stack development, software engineering, and database systems/administration. Some of my recent projects have included work with C++, HTML, CSS, Javascript, PHP, SQL, Swift and Python. I also have significant experience with Java.. 
 
-Currently, I am working as a full-stack software engineer with [GiftDrive](giftdrive.org), using Typescript, Node.js, Postgres, Cursor, and Codex to develop and maintain features on the platform. 
+Currently, I am working as a full-stack software engineer with [GiftDrive](https://giftdrive.org), using Typescript, Node.js, Postgres, Cursor, and Codex to develop and maintain features on the platform. 
 
 ### 📫 How to reach me:
 * LinkedIn - https://www.linkedin.com/in/lindsayhall171/
